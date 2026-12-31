@@ -18,7 +18,7 @@ library_name: transformers
 
 # MedGemma-2-26B-A4B-it — Abliterated (Low-KL) · NVFP4
 
-![MedGemma-2-26B-A4B-it Abliterated Low-KL NVFP4 on RTX PRO 6000 Blackwell](https://github.com/gsgun/LLMRecipes/raw/main/medgemma2-26b-lowkl-nvfp4-rtx-pro-6000/banner.webp)
+![MedGemma-2-26B-A4B-it Abliterated Low-KL NVFP4 on RTX PRO 6000 Blackwell](https://raw.githubusercontent.com/gsgun/medgemma2-26b-lowkl-nvfp4-rtx-pro-6000/main/banner.webp)
 
 > [!IMPORTANT]
 > **This is a modified derivative of Google's MedGemma 2, not an official Google model.**
